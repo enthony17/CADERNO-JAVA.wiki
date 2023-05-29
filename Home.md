@@ -46,4 +46,8 @@
 `println (myText)`
 `}`
 
+## 3-Olá mundo Kotlin e variaveis
 
+## 4-Operadores matemáticos Kotlin
+
+## 5-
