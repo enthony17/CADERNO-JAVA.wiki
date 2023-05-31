@@ -55,3 +55,4 @@ https://github.com/enthony17/CADERNO-JAVA/blob/main/main.kt
 ## 6-Classes em Kotlin
 
 ## 7-Classes em Java
+https://github.com/enthony17/CADERNO-JAVA/blob/main/classe.java
