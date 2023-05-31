@@ -49,7 +49,7 @@
 ## 3-Olá mundo Kotlin e variaveis
 https://github.com/enthony17/CADERNO-JAVA/blob/main/main%20(2).kt
 ## 4-Operadores matemáticos Kotlin
-https://github.com/enthony17/CADERNO-JAVA/blob/main/main%20(1).kt
+https://github.com/enthony17/CADERNO-JAVA/blob/main/matematicakt
 ## 5-Condição if else kotlin
 https://github.com/enthony17/CADERNO-JAVA/blob/main/main.kt
 ## 6-Classes em Kotlin
