@@ -52,3 +52,6 @@ https://github.com/enthony17/CADERNO-JAVA/blob/main/main%20(2).kt
 https://github.com/enthony17/CADERNO-JAVA/blob/main/main%20(1).kt
 ## 5-Condição if else kotlin
 https://github.com/enthony17/CADERNO-JAVA/blob/main/main.kt
+## 6-Classes em Kotlin
+
+## 7-Classes em Java
