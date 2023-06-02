@@ -56,3 +56,5 @@ https://github.com/enthony17/CADERNO-JAVA/blob/main/main.kt
 https://github.com/enthony17/CADERNO-JAVA/blob/main/classek.kt
 ## 7-Classes em Java
 https://github.com/enthony17/CADERNO-JAVA/blob/main/classe.java
+## 8-Método Java
+https://github.com/enthony17/CADERNO-JAVA/blob/main/metodo.java
