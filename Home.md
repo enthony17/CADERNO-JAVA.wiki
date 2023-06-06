@@ -58,3 +58,5 @@ https://github.com/enthony17/CADERNO-JAVA/blob/main/classek.kt
 https://github.com/enthony17/CADERNO-JAVA/blob/main/classe.java
 ## 8-Método Java
 https://github.com/enthony17/CADERNO-JAVA/blob/main/metodo.java
+## 9-Variaveis Boolean
+https://github.com/enthony17/CADERNO-JAVA/blob/main/Variaveisbooleana.kt
