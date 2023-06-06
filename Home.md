@@ -61,3 +61,4 @@ https://github.com/enthony17/CADERNO-JAVA/blob/main/metodo.java
 ## 9-Variaveis Boolean
 https://github.com/enthony17/CADERNO-JAVA/blob/main/Variaveisbooleana.kt
 ## 10- Funções Kotlin
+https://github.com/enthony17/CADERNO-JAVA/blob/main/funcoeskotlin.kt
