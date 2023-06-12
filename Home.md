@@ -62,5 +62,6 @@ https://github.com/enthony17/CADERNO-JAVA/blob/main/metodo.java
 https://github.com/enthony17/CADERNO-JAVA/blob/main/Variaveisbooleana.kt
 ## 10- Funções Kotlin
 https://github.com/enthony17/CADERNO-JAVA/blob/main/funcoeskotlin.kt
-## 11- Funções Kotlin 2- passando parametros e retornando
+## 11- Funções 2 Kotlin - passando parametros e retornando
 https://github.com/enthony17/CADERNO-JAVA/blob/main/funçoeskt3.kt
+## 12-Classes 2 Kotlin 
