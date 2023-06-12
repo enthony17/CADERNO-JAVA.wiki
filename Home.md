@@ -65,3 +65,4 @@ https://github.com/enthony17/CADERNO-JAVA/blob/main/funcoeskotlin.kt
 ## 11- Funções 2 Kotlin - passando parametros e retornando
 https://github.com/enthony17/CADERNO-JAVA/blob/main/funçoeskt3.kt
 ## 12-Classes 2 Kotlin 
+https://github.com/enthony17/CADERNO-JAVA/blob/main/classekt2.kt
