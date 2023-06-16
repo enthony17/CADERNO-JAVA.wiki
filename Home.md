@@ -68,8 +68,11 @@ https://github.com/enthony17/CADERNO-JAVA/blob/main/funçoeskt3.kt
 https://github.com/enthony17/CADERNO-JAVA/blob/main/classekt2.kt
 ## 13- Calculadora Kotlin
 https://github.com/enthony17/CADERNO-JAVA/blob/main/calculadorakotlin.kt
-Acesso app replit.com
-Para programar uma calculadora 4 operações usando a linguagem Kotlin, faremos uso do app replit.com Faça login no replit.com e em busque pela linguagem kotlin crie um novo programa kotlin
+
+# Tutorial:
+
+* Acesso app replit.com
+* Para programar uma calculadora 4 operações usando a linguagem Kotlin, faremos uso do app replit.com Faça login no replit.com e em busque pela linguagem kotlin crie um novo programa kotlin
 
 coloque o código abaixo e dê play para ver o funcionamento:
 
