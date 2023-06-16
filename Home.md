@@ -83,7 +83,7 @@ coloque o código abaixo e dê play para ver o funcionamento:
 
 
 
-    // 1 - Faça um programa em kotlin que solicite dois numeros inteiros do usuario, o programa faz a soma desses números e exibe a resposta
+  // 1 - Faça um programa em kotlin que solicite dois numeros inteiros do usuario, o programa faz a soma desses números e exibe a resposta
 
 
 
@@ -196,9 +196,13 @@ coloque o código abaixo e dê play para ver o funcionamento:
 
 
 }
-A função println() exibe uma mensagem na tela
-Em seguida a função readLine()!! solicita digitação do usuário e grava em uma variável
+
+
+
+
+* A função println() exibe uma mensagem na tela
+* Em seguida a função readLine()!! solicita digitação do usuário e grava em uma variável
 a calculadora também solicita do usuário para digitar no teclado, mas todo dado digitado pelo usuário é entendido pelo interpretador kotlin como um dado String, ou seja como texto.
-É necessário então transformar o dado String para Int (inteiro) usando a função .toInt() como no exemplo num1.toInt()
-código no repositório:
+* É necessário então transformar o dado String para Int (inteiro) usando a função .toInt() como no exemplo num1.toInt()
+
  
